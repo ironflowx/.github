@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/ironflowx/.github/blob/main/SECURITY.md
+    about: Do not open a public issue. Follow SECURITY.md and report it privately. There is no bug bounty.

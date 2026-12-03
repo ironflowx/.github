@@ -14,4 +14,4 @@ It is inspired by [Ironflow](https://ironflow.run). Ironflow 1.x, the shipping p
 | [ironflow](https://github.com/ironflowx/ironflow) | Ironflow engine | In development |
 | [foundation](https://github.com/ironflowx/foundation) | Shared foundation crates | Early development · [![latest release](https://img.shields.io/github/v/release/ironflowx/foundation?label=latest%20release)](https://github.com/ironflowx/foundation/releases/latest) |
 
-All projects are MIT licensed. Issues and PRs welcome: see the [contributing guide](https://github.com/ironflowx/.github/blob/main/CONTRIBUTING.md). Report security problems privately as described in the [security policy](https://github.com/ironflowx/.github/blob/main/SECURITY.md).
+All projects are MIT licensed. Issues welcome — see the [contributing guide](https://github.com/ironflowx/.github/blob/main/CONTRIBUTING.md). Pull requests are by invitation. Report security problems privately as described in the [security policy](https://github.com/ironflowx/.github/blob/main/SECURITY.md).

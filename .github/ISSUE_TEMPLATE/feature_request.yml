@@ -1,0 +1,53 @@
+name: Feature request
+description: A change or a new capability.
+title: "Feature: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        File this yourself. An autonomous agent or bot must not open an issue.
+
+        Propose the feature or the design here. A maintainer decides whether to accept it before any code is written.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What is hard or missing, and who it affects.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: The change you want, and how you imagine it working.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives
+      description: Other approaches you considered. If you considered none, say so.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: ai-assistance
+    attributes:
+      label: AI assistance
+      description: If a tool helped you write this request, select Assisted and describe the tool and the extent below.
+      options:
+        - "None"
+        - "Assisted — describe the tool and extent"
+    validations:
+      required: true
+
+  - type: textarea
+    id: ai-details
+    attributes:
+      label: If assisted, describe the tool and extent
+      description: Required when you selected Assisted. Name the tool and how much of this request it wrote. Leave this empty when you selected None.
+    validations:
+      required: false

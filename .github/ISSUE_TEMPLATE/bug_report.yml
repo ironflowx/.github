@@ -1,0 +1,77 @@
+name: Bug report
+description: Something does not work as it should.
+title: "Bug: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        File this yourself. An autonomous agent or bot must not open an issue.
+
+        For a security problem, do not open a public issue. Follow the [security policy](https://github.com/ironflowx/.github/blob/main/SECURITY.md) and report it privately. There is no bug bounty.
+
+  - type: input
+    id: crate-version
+    attributes:
+      label: Crate and version
+      description: The crate, and the version or commit you are using.
+      placeholder: segment-log 0.1.0
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system, architecture, and Rust toolchain.
+      placeholder: |
+        OS: Ubuntu 24.04 (x86_64)
+        rustc: 1.83.0
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: A short sequence that shows the bug. A failing test or a snippet helps.
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What you expected to happen.
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: What happened instead. Include the error text if there is any.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: ai-assistance
+    attributes:
+      label: AI assistance
+      description: If a tool helped you write this report, select Assisted and describe the tool and the extent below.
+      options:
+        - "None"
+        - "Assisted — describe the tool and extent"
+    validations:
+      required: true
+
+  - type: textarea
+    id: ai-details
+    attributes:
+      label: If assisted, describe the tool and extent
+      description: Required when you selected Assisted. Name the tool and how much of this report it wrote. Leave this empty when you selected None.
+    validations:
+      required: false
